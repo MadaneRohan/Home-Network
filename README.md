@@ -1,53 +1,66 @@
-Cisco Packet Tracer – Home Network Configuration
+🏠 Home Network Configuration Using Cisco Packet Tracer
 📌 Project Overview
 
-This project demonstrates the design and configuration of a Home Network using Cisco Packet Tracer. The network includes wired and wireless connectivity, a DNS server, an ISP router, and multiple end-user devices.
+This project demonstrates the design and configuration of a Home Network using Cisco Packet Tracer. The network consists of wired and wireless devices, a DNS server, a local server, an ISP router, a switch, and a wireless access point.
+
+The main objective of this project is to understand how different networking devices communicate with each other and how wired and wireless connectivity can be established in a home network environment.
 
 🖥️ Network Devices Used
-1 DNS Server
-1 ISP Router
-1 Switch
-1 Wireless Access Point
-2 Desktop PCs
-1 Laptop
-1 Smartphone
-🎯 Project Objectives
-Design a basic home network topology.
-Configure network devices using Cisco Packet Tracer.
-Establish wired connectivity between PCs and the switch.
-Provide wireless connectivity through an access point.
-Configure DNS services for domain name resolution.
-Test communication between network devices.
+
+The following devices are used in this project:
+
+Device	Quantity	Purpose
+DNS Server	1	Provides domain name resolution
+ISP Router	1	Handles network routing
+Switch	1	Connects wired network devices
+Wireless Access Point	1	Provides wireless connectivity
+Desktop PCs	2	Wired client devices
+Laptop	1	Wireless client device
+Smartphone	1	Wireless client device
+Local Server	1	Hosts local network services
+
+Total Devices: 9
+
 🌐 Network Architecture
 
-The network consists of:
+The home network consists of the following components:
 
-A router for routing network traffic.
-A switch for connecting wired devices.
-A DNS server for domain name resolution.
-A wireless access point for wireless clients.
-PCs, a laptop, and a smartphone as end devices.
-🛠️ Tools Used
+ISP Router: Used for routing network traffic.
+Switch: Connects wired devices within the local network.
+DNS Server: Resolves domain names into IP addresses.
+Local Server: Provides services within the local network.
+Wireless Access Point: Provides Wi-Fi connectivity.
+Desktop PCs: Connect to the network through wired connections.
+Laptop and Smartphone: Connect to the network wirelessly.
+🎯 Project Objectives
+Design a home network topology using Cisco Packet Tracer.
+Configure networking devices.
+Establish wired connectivity between network devices.
+Configure wireless connectivity using an access point.
+Understand DNS server functionality.
+Understand the role of a local server in a home network.
+Test communication between connected devices.
+🛠️ Technologies and Tools Used
 Cisco Packet Tracer
-TCP/IP Networking
-DNS
-Wired and Wireless Networking
-🧪 Testing
+Computer Networking
+TCP/IP Protocol
+DNS (Domain Name System)
+Wired Networking
+Wireless Networking
+IP Addressing
+⚙️ Network Configuration
 
-Network functionality can be tested using:
+The project includes the configuration and connection of:
 
-Ping connectivity tests.
-DNS name resolution tests.
-Communication between wired and wireless devices.
-📁 Project Files
-.pkt – Cisco Packet Tracer network simulation file.
-Screenshots/ – Network topology and configuration screenshots.
-📚 Learning Outcomes
-Understanding home network architecture.
-Practical experience with networking devices.
-Understanding DNS configuration.
-Learning wired and wireless network connectivity.
-Basic network troubleshooting.
-👨‍💻 Conclusion
+ISP Router
+Network Switch
+DNS Server
+Local Server
+Wireless Access Point
+Wired and wireless client devices
+🧪 Network Testing
 
-This project helped me understand how a home network is designed and configured using Cisco Packet Tracer, combining wired and wireless devices with DNS services.
+The following tests can be performed to verify network connectivity:
+
+Ping test between connected devices.
+DNS name resolution
